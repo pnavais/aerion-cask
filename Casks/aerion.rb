@@ -1,13 +1,13 @@
 cask "aerion" do
-  version "0.3.6"
+  version "0.3.8"
 
   # Choose the correct archive for Intel (amd64) vs Apple Silicon (arm64)
   if Hardware::CPU.intel?
-    sha256 "800beac959a66d3e31c4af1157618b4dc6b65ce40899f99d456d0163fbeb93ea"
-    url "https://github.com/hkdb/aerion/releases/download/v0.3.6/Aerion-darwin-amd64.zip"
+    sha256 "46a0dbe3857140adaede229389f4bfaaf1ac2d95e21da70ec7d89d3c45f6cab7"
+    url "https://github.com/hkdb/aerion/releases/download/v0.3.8/Aerion-darwin-amd64.zip"
   else
-    sha256 "9bb613d402bdf5b8beeea65926dc2c13bb379003c08dfd138bd0750ba3aae767"
-    url "https://github.com/hkdb/aerion/releases/download/v0.3.6/Aerion-darwin-arm64.zip"
+    sha256 "88038cc138e29e87681a716867338e2807ee0a134eb07c7a40aac84c4f7a3b31"
+    url "https://github.com/hkdb/aerion/releases/download/v0.3.8/Aerion-darwin-arm64.zip"
   end
 
   name "Aerion"
